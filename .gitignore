@@ -1,0 +1,18 @@
+# PyCharm / IDE settings
+.idea/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Virtual environments (dacă creezi unul vreodată)
+venv/
+.venv/
+
+# Generated video outputs
+*.mp4
+*.gif
+
+# OS generated files
+.DS_Store
+Thumbs.db

@@ -1,0 +1,5 @@
+pillow
+numpy
+imageio[ffmpeg]
+
+# Note: imageio[ffmpeg] automatically downloads the required ffmpeg binary for exporting .mp4 videos, so you do not need to install it separately.
